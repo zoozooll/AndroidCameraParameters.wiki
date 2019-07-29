@@ -1,114 +1,129 @@
 Camera2 API supports the followed CameraCharacteristics Key   
 ```java
-        val list = ArrayList<CameraCharacteristics.Key<*>>()  
-        list.add(CameraCharacteristics.COLOR_CORRECTION_AVAILABLE_ABERRATION_MODES)  
-        list.add(CameraCharacteristics.CONTROL_AE_AVAILABLE_ANTIBANDING_MODES)  
-        list.add(CameraCharacteristics.CONTROL_AE_AVAILABLE_MODES)  
-        list.add(CameraCharacteristics.CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES)  
-        list.add(CameraCharacteristics.CONTROL_AE_COMPENSATION_RANGE)  
-        list.add(CameraCharacteristics.CONTROL_AE_COMPENSATION_STEP)  
-        list.add(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES)  
-        list.add(CameraCharacteristics.CONTROL_AVAILABLE_EFFECTS)  
-        list.add(CameraCharacteristics.CONTROL_AVAILABLE_SCENE_MODES)  
-        list.add(CameraCharacteristics.CONTROL_AVAILABLE_VIDEO_STABILIZATION_MODES)  
-        list.add(CameraCharacteristics.CONTROL_AWB_AVAILABLE_MODES)  
-//hide        list.add(CameraCharacteristics.CONTROL_MAX_REGIONS)  
-  list.add(CameraCharacteristics.CONTROL_MAX_REGIONS_AE)  
-        list.add(CameraCharacteristics.CONTROL_MAX_REGIONS_AWB)  
-        list.add(CameraCharacteristics.CONTROL_MAX_REGIONS_AF)  
-//hide        list.add(CameraCharacteristics.CONTROL_AVAILABLE_HIGH_SPEED_VIDEO_CONFIGURATIONS)  
-  if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.CONTROL_AE_LOCK_AVAILABLE)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.CONTROL_AWB_LOCK_AVAILABLE)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.CONTROL_AVAILABLE_MODES)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) list.add(CameraCharacteristics.CONTROL_POST_RAW_SENSITIVITY_BOOST_RANGE)  
-        list.add(CameraCharacteristics.EDGE_AVAILABLE_EDGE_MODES)  
-        list.add(CameraCharacteristics.FLASH_INFO_AVAILABLE)  
-        list.add(CameraCharacteristics.HOT_PIXEL_AVAILABLE_HOT_PIXEL_MODES)  
-        list.add(CameraCharacteristics.JPEG_AVAILABLE_THUMBNAIL_SIZES)  
-        list.add(CameraCharacteristics.LENS_INFO_AVAILABLE_APERTURES)  
-        list.add(CameraCharacteristics.LENS_INFO_AVAILABLE_FILTER_DENSITIES)  
-        list.add(CameraCharacteristics.LENS_INFO_AVAILABLE_FOCAL_LENGTHS)  
-        list.add(CameraCharacteristics.LENS_INFO_AVAILABLE_OPTICAL_STABILIZATION)  
-        list.add(CameraCharacteristics.LENS_INFO_HYPERFOCAL_DISTANCE)  
-        list.add(CameraCharacteristics.LENS_INFO_MINIMUM_FOCUS_DISTANCE)  
-//hide        list.add(CameraCharacteristics.LENS_INFO_SHADING_MAP_SIZE)  
-  list.add(CameraCharacteristics.LENS_INFO_FOCUS_DISTANCE_CALIBRATION)  
-        list.add(CameraCharacteristics.LENS_FACING)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.LENS_POSE_ROTATION)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.LENS_POSE_TRANSLATION)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.LENS_INTRINSIC_CALIBRATION)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.LENS_RADIAL_DISTORTION)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) list.add(CameraCharacteristics.LENS_POSE_REFERENCE)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) list.add(CameraCharacteristics.LENS_DISTORTION)  
-        list.add(CameraCharacteristics.NOISE_REDUCTION_AVAILABLE_NOISE_REDUCTION_MODES)  
-//hide        list.add(CameraCharacteristics.QUIRKS_USE_PARTIAL_RESULT)  
-//hide        list.add(CameraCharacteristics.REQUEST_MAX_NUM_OUTPUT_STREAMS)  
-  list.add(CameraCharacteristics.REQUEST_MAX_NUM_OUTPUT_RAW)  
-        list.add(CameraCharacteristics.REQUEST_MAX_NUM_OUTPUT_PROC)  
-        list.add(CameraCharacteristics.REQUEST_MAX_NUM_OUTPUT_PROC_STALLING)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.REQUEST_MAX_NUM_INPUT_STREAMS)  
-        list.add(CameraCharacteristics.REQUEST_PIPELINE_MAX_DEPTH)  
-        list.add(CameraCharacteristics.REQUEST_PARTIAL_RESULT_COUNT)  
-        list.add(CameraCharacteristics.REQUEST_AVAILABLE_CAPABILITIES)  
-//hide        list.add(CameraCharacteristics.REQUEST_AVAILABLE_REQUEST_KEYS)  
-//hide        list.add(CameraCharacteristics.REQUEST_AVAILABLE_RESULT_KEYS)  
-//hide        list.add(CameraCharacteristics.REQUEST_AVAILABLE_CHARACTERISTICS_KEYS)  
-//hide        list.add(CameraCharacteristics.REQUEST_AVAILABLE_SESSION_KEYS)  
-//hide        list.add(CameraCharacteristics.REQUEST_AVAILABLE_PHYSICAL_CAMERA_REQUEST_KEYS)  
-//hide        list.add(CameraCharacteristics.SCALER_AVAILABLE_FORMATS)  
-//hide        list.add(CameraCharacteristics.SCALER_AVAILABLE_JPEG_MIN_DURATIONS)  
-//hide        list.add(CameraCharacteristics.SCALER_AVAILABLE_JPEG_SIZES)  
-  list.add(CameraCharacteristics.SCALER_AVAILABLE_MAX_DIGITAL_ZOOM)  
-//hide       list.add(CameraCharacteristics.SCALER_AVAILABLE_PROCESSED_MIN_DURATIONS)  
-//hide       list.add(CameraCharacteristics.SCALER_AVAILABLE_PROCESSED_SIZES)  
-//hide       list.add(CameraCharacteristics.SCALER_AVAILABLE_INPUT_OUTPUT_FORMATS_MAP)  
-//hide       list.add(CameraCharacteristics.SCALER_AVAILABLE_STREAM_CONFIGURATIONS)  
-//hide       list.add(CameraCharacteristics.SCALER_AVAILABLE_MIN_FRAME_DURATIONS)  
-//hide       list.add(CameraCharacteristics.SCALER_AVAILABLE_STALL_DURATIONS)  
-  list.add(CameraCharacteristics.SCALER_STREAM_CONFIGURATION_MAP)  
-        list.add(CameraCharacteristics.SCALER_CROPPING_TYPE)  
-        list.add(CameraCharacteristics.SENSOR_INFO_ACTIVE_ARRAY_SIZE)  
-        list.add(CameraCharacteristics.SENSOR_INFO_SENSITIVITY_RANGE)  
-        list.add(CameraCharacteristics.SENSOR_INFO_COLOR_FILTER_ARRANGEMENT)  
-        list.add(CameraCharacteristics.SENSOR_INFO_EXPOSURE_TIME_RANGE)  
-        list.add(CameraCharacteristics.SENSOR_INFO_MAX_FRAME_DURATION)  
-        list.add(CameraCharacteristics.SENSOR_INFO_PHYSICAL_SIZE)  
-        list.add(CameraCharacteristics.SENSOR_INFO_PIXEL_ARRAY_SIZE)  
-        list.add(CameraCharacteristics.SENSOR_INFO_WHITE_LEVEL)  
-        list.add(CameraCharacteristics.SENSOR_INFO_TIMESTAMP_SOURCE)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.SENSOR_INFO_LENS_SHADING_APPLIED)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.SENSOR_INFO_PRE_CORRECTION_ACTIVE_ARRAY_SIZE)  
-        list.add(CameraCharacteristics.SENSOR_REFERENCE_ILLUMINANT1)  
-        list.add(CameraCharacteristics.SENSOR_REFERENCE_ILLUMINANT2)  
-        list.add(CameraCharacteristics.SENSOR_CALIBRATION_TRANSFORM1)  
-        list.add(CameraCharacteristics.SENSOR_CALIBRATION_TRANSFORM2)  
-        list.add(CameraCharacteristics.SENSOR_COLOR_TRANSFORM1)  
-        list.add(CameraCharacteristics.SENSOR_COLOR_TRANSFORM2)  
-        list.add(CameraCharacteristics.SENSOR_FORWARD_MATRIX1)  
-        list.add(CameraCharacteristics.SENSOR_FORWARD_MATRIX2)  
-        list.add(CameraCharacteristics.SENSOR_BLACK_LEVEL_PATTERN)  
-        list.add(CameraCharacteristics.SENSOR_MAX_ANALOG_SENSITIVITY)  
-        list.add(CameraCharacteristics.SENSOR_ORIENTATION)  
-        list.add(CameraCharacteristics.SENSOR_AVAILABLE_TEST_PATTERN_MODES)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) list.add(CameraCharacteristics.SENSOR_OPTICAL_BLACK_REGIONS)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) list.add(CameraCharacteristics.SHADING_AVAILABLE_MODES)  
-        list.add(CameraCharacteristics.STATISTICS_INFO_AVAILABLE_FACE_DETECT_MODES)  
-        list.add(CameraCharacteristics.STATISTICS_INFO_MAX_FACE_COUNT)  
-        list.add(CameraCharacteristics.STATISTICS_INFO_AVAILABLE_HOT_PIXEL_MAP_MODES)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.STATISTICS_INFO_AVAILABLE_LENS_SHADING_MAP_MODES)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) list.add(CameraCharacteristics.STATISTICS_INFO_AVAILABLE_OIS_DATA_MODES)  
-        list.add(CameraCharacteristics.TONEMAP_MAX_CURVE_POINTS)  
-        list.add(CameraCharacteristics.TONEMAP_AVAILABLE_TONE_MAP_MODES)  
-//hide        list.add(CameraCharacteristics.LED_AVAILABLE_LEDS)  
-  list.add(CameraCharacteristics.INFO_SUPPORTED_HARDWARE_LEVEL)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) list.add(CameraCharacteristics.INFO_VERSION)  
-        list.add(CameraCharacteristics.SYNC_MAX_LATENCY)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.REPROCESS_MAX_CAPTURE_STALL)  
-//hide        list.add(CameraCharacteristics.DEPTH_AVAILABLE_DEPTH_STREAM_CONFIGURATIONS)  
-//hide        list.add(CameraCharacteristics.DEPTH_AVAILABLE_DEPTH_MIN_FRAME_DURATIONS)  
-//hide        list.add(CameraCharacteristics.DEPTH_AVAILABLE_DEPTH_STALL_DURATIONS)  
-  if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) list.add(CameraCharacteristics.DEPTH_DEPTH_IS_EXCLUSIVE)  
-//hide        list.add(CameraCharacteristics.LOGICAL_MULTI_CAMERA_PHYSICAL_IDS)  
-  if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) list.add(CameraCharacteristics.LOGICAL_MULTI_CAMERA_SENSOR_SYNC_TYPE)  
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) list.add(CameraCharacteristics.DISTORTION_CORRECTION_AVAILABLE_MODES)
+        COLOR_CORRECTION_AVAILABLE_ABERRATION_MODES
+        CONTROL_AE_AVAILABLE_ANTIBANDING_MODES
+        CONTROL_AE_AVAILABLE_MODES
+        CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES
+        CONTROL_AE_COMPENSATION_RANGE
+        CONTROL_AE_COMPENSATION_STEP
+        CONTROL_AF_AVAILABLE_MODES
+        CONTROL_AVAILABLE_EFFECTS
+        CONTROL_AVAILABLE_SCENE_MODES
+        CONTROL_AVAILABLE_VIDEO_STABILIZATION_MODES
+        CONTROL_AWB_AVAILABLE_MODES
+//hide  CONTROL_MAX_REGIONS
+        CONTROL_MAX_REGIONS_AE
+        CONTROL_MAX_REGIONS_AWB
+        CONTROL_MAX_REGIONS_AF
+//hide  CONTROL_AVAILABLE_HIGH_SPEED_VIDEO_CONFIGURATIONS
+        CONTROL_AE_LOCK_AVAILABLE
+        CONTROL_AWB_LOCK_AVAILABLE
+        CONTROL_AVAILABLE_MODES
+        CONTROL_POST_RAW_SENSITIVITY_BOOST_RANGE
+
+        EDGE_AVAILABLE_EDGE_MODES
+        FLASH_INFO_AVAILABLE
+        HOT_PIXEL_AVAILABLE_HOT_PIXEL_MODES
+        JPEG_AVAILABLE_THUMBNAIL_SIZES
+        LENS_INFO_AVAILABLE_APERTURES
+        LENS_INFO_AVAILABLE_FILTER_DENSITIES
+        LENS_INFO_AVAILABLE_FOCAL_LENGTHS
+        LENS_INFO_AVAILABLE_OPTICAL_STABILIZATION
+        LENS_INFO_HYPERFOCAL_DISTANCE
+        LENS_INFO_MINIMUM_FOCUS_DISTANCE
+//hide  LENS_INFO_SHADING_MAP_SIZE
+        LENS_INFO_FOCUS_DISTANCE_CALIBRATION
+        LENS_FACING
+        LENS_POSE_ROTATION
+        LENS_POSE_TRANSLATION
+        LENS_INTRINSIC_CALIBRATION
+        LENS_RADIAL_DISTORTION
+        LENS_POSE_REFERENCE
+        LENS_DISTORTION
+
+        NOISE_REDUCTION_AVAILABLE_NOISE_REDUCTION_MODES
+
+//hide  QUIRKS_USE_PARTIAL_RESULT
+
+//hide  REQUEST_MAX_NUM_OUTPUT_STREAMS
+        REQUEST_MAX_NUM_OUTPUT_RAW
+        REQUEST_MAX_NUM_OUTPUT_PROC
+        REQUEST_MAX_NUM_OUTPUT_PROC_STALLING
+        REQUEST_MAX_NUM_INPUT_STREAMS
+        REQUEST_PIPELINE_MAX_DEPTH
+        REQUEST_PARTIAL_RESULT_COUNT
+        REQUEST_AVAILABLE_CAPABILITIES
+//hide  REQUEST_AVAILABLE_REQUEST_KEYS
+//hide  REQUEST_AVAILABLE_RESULT_KEYS
+//hide  REQUEST_AVAILABLE_CHARACTERISTICS_KEYS
+//hide  REQUEST_AVAILABLE_SESSION_KEYS
+//hide  REQUEST_AVAILABLE_PHYSICAL_CAMERA_REQUEST_KEYS
+
+//hide  SCALER_AVAILABLE_FORMATS
+//hide  SCALER_AVAILABLE_JPEG_MIN_DURATIONS
+//hide  SCALER_AVAILABLE_JPEG_SIZES
+        SCALER_AVAILABLE_MAX_DIGITAL_ZOOM
+//hide  SCALER_AVAILABLE_PROCESSED_MIN_DURATIONS
+//hide  SCALER_AVAILABLE_PROCESSED_SIZES
+//hide  SCALER_AVAILABLE_INPUT_OUTPUT_FORMATS_MAP
+//hide  SCALER_AVAILABLE_STREAM_CONFIGURATIONS
+//hide  SCALER_AVAILABLE_MIN_FRAME_DURATIONS
+//hide  SCALER_AVAILABLE_STALL_DURATIONS
+        SCALER_STREAM_CONFIGURATION_MAP
+        SCALER_CROPPING_TYPE
+
+        SENSOR_INFO_ACTIVE_ARRAY_SIZE
+        SENSOR_INFO_SENSITIVITY_RANGE
+        SENSOR_INFO_COLOR_FILTER_ARRANGEMENT
+        SENSOR_INFO_EXPOSURE_TIME_RANGE
+        SENSOR_INFO_MAX_FRAME_DURATION
+        SENSOR_INFO_PHYSICAL_SIZE
+        SENSOR_INFO_PIXEL_ARRAY_SIZE
+        SENSOR_INFO_WHITE_LEVEL
+        SENSOR_INFO_TIMESTAMP_SOURCE
+        SENSOR_INFO_LENS_SHADING_APPLIED
+        SENSOR_INFO_PRE_CORRECTION_ACTIVE_ARRAY_SIZE
+        SENSOR_REFERENCE_ILLUMINANT1
+        SENSOR_REFERENCE_ILLUMINANT2
+        SENSOR_CALIBRATION_TRANSFORM1
+        SENSOR_CALIBRATION_TRANSFORM2
+        SENSOR_COLOR_TRANSFORM1
+        SENSOR_COLOR_TRANSFORM2
+        SENSOR_FORWARD_MATRIX1
+        SENSOR_FORWARD_MATRIX2
+        SENSOR_BLACK_LEVEL_PATTERN
+        SENSOR_MAX_ANALOG_SENSITIVITY
+        SENSOR_ORIENTATION
+        SENSOR_AVAILABLE_TEST_PATTERN_MODES
+        SENSOR_OPTICAL_BLACK_REGIONS
+
+        SHADING_AVAILABLE_MODES
+
+        STATISTICS_INFO_AVAILABLE_FACE_DETECT_MODES
+        STATISTICS_INFO_MAX_FACE_COUNT
+        STATISTICS_INFO_AVAILABLE_HOT_PIXEL_MAP_MODES
+        STATISTICS_INFO_AVAILABLE_LENS_SHADING_MAP_MODES
+        STATISTICS_INFO_AVAILABLE_OIS_DATA_MODES
+
+        TONEMAP_MAX_CURVE_POINTS
+        TONEMAP_AVAILABLE_TONE_MAP_MODES
+
+//hide  LED_AVAILABLE_LEDS
+
+        INFO_SUPPORTED_HARDWARE_LEVEL
+        INFO_VERSION
+
+        SYNC_MAX_LATENCY
+
+        REPROCESS_MAX_CAPTURE_STALL
+
+//hide  DEPTH_AVAILABLE_DEPTH_STREAM_CONFIGURATIONS
+//hide  DEPTH_AVAILABLE_DEPTH_MIN_FRAME_DURATIONS
+//hide  DEPTH_AVAILABLE_DEPTH_STALL_DURATIONS
+        DEPTH_DEPTH_IS_EXCLUSIVE
+
+//hide  LOGICAL_MULTI_CAMERA_PHYSICAL_IDS
+        LOGICAL_MULTI_CAMERA_SENSOR_SYNC_TYPE
+
+        DISTORTION_CORRECTION_AVAILABLE_MODES
 ```
